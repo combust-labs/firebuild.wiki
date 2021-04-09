@@ -23,3 +23,4 @@
 12. Extract the actual command executors into separate packages, outside of the command implementations.
 13. CONSIDER: Create a daemon to execute all firebuild operations via gRPC and HTTP API.
   - The API will enable operating via tools like Packer, Terraform and Nomad
+14. Work towards more permissive license
